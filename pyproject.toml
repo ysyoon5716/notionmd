@@ -1,0 +1,21 @@
+[project]
+name = "notionmd"
+version = "0.1.0"
+description = "CLI tool to upload markdown files to Notion with LaTeX equation support"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "notion-client>=2.0.0",
+    "click>=8.1.0",
+    "markdown-it-py>=3.0.0",
+]
+
+[project.scripts]
+notionmd = "notionmd.cli:main"
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
